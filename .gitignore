@@ -1,0 +1,10 @@
+# Personal user data (favorites, private notes, addresses, follow-ups)
+data/user_state.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.tmp.*
+.DS_Store
+.venv/
+dist/
